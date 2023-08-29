@@ -9,6 +9,7 @@ Project files for each platform:
 ## Prerequisites
 
 Most prerequisites are in the `depends` folder.
+* Android: JDK17
 * OpenCV: `calib3d`, `core`, `features2d`, `flann`, `imgproc`.
 * SDL
 * libjpeg
