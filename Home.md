@@ -8,6 +8,9 @@ The application guides the user through the process of capturing images of a cal
 
 Versions of the artoolkitX camera calibration app published by artoolkitX allow for uploading to a central server. Once a calibration for a particular device has been submitted, artoolkitX includes built-in support to allow users of the same device to fetch and cache this calibration information at runtime. The calibration service is open-source and users who wish to control the calibrations offered to users o their artoolkitX-based apps are encouraged to set up their own service to provide calibrations. See https://github.com/artoolkitx/artoolkitx-calibration-server.
 
+## How it works
+![Camera calibration overview](images/howItWorks.png)
+
 ## Installing the app
 
 * [[Android installation]]
