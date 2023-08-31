@@ -18,10 +18,10 @@ If you are using the mobile apps, printing of either the A4 or US Letter size sq
 
 Once the pattern is printed, measure carefully with an accurate ruler to check that the pattern size is as expected. For example, squares on the small chessboard should be exactly 30mm wide, and on the large chessboard they should be exactly 20mm wide:
 
-![Checking calibration scaling](images/calibration-board-large.jpg)
+![Calibration board (large)](images/calibration-scaling.jpg)
 
 Example of large pattern affixed to board:
-![Calibration board (large)](images/calibration-scaling.jpg)
+![Checking calibration scaling](images/calibration-board-large.jpg)
 
 Example of small pattern fixed to board:
 ![Calibration board (small)](images/calibration-board-small.jpg)
