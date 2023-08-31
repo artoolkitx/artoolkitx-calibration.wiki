@@ -2,8 +2,7 @@
 
 "Sideloading" is the term for loading an app onto your Android device via a direct connection to another computer. It is an alternative to "downloading" the app from either an official app store or from a website.
 
-[[Where to get a build]]
-[[nable developer mode on your device]]
+[[Where to get a build|Android-installation#where-to-get-a-build]]
 
 ## Installing
 
