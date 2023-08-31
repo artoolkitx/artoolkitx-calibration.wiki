@@ -13,7 +13,7 @@ The commands in this tutorial should be entered into your command-line terminal.
 
 ADB, the Android Debug Bridge, is a command-line tool which allows you to perform a variety of different functions on your Android-based VR device remotely from your PC. We will be using its ability to install and uninstall apps.
 
-[[Follow these instructions]]
+[[Follow these instructions|Developer-workflow:-install-ADB]]
 
 ## Install Camera Calibration via adb
 
